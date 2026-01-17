@@ -16,9 +16,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         setTimeout(() => {
             isLinked = false
-            leftHand.style.transition = "1s ease-out"
+            leftHand.style.transition = "0.3s ease-out"
             leftHand.style.left = "0px"
-            leftHand.style.transition = "none"
         }, 3000)
     }
     function linkedToParent() {
